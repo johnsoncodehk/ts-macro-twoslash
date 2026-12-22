@@ -53,7 +53,7 @@
   },
   "dependencies": {
     "@ts-macro/language-plugin": "^0.3.1",
-    "@volar/language-core": "^2.4.22",
+    "@volar/language-core": "~2.4.22",
     "ts-macro": "^0.3.1",
     "twoslash": "^0.3.3",
     "twoslash-protocol": "^0.3.3"

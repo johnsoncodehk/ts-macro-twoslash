@@ -12,7 +12,7 @@ importers:
         specifier: ^0.3.1
         version: 0.3.1(rollup@4.46.2)
       '@volar/language-core':
-        specifier: ^2.4.22
+        specifier: ~2.4.22
         version: 2.4.22
       ts-macro:
         specifier: ^0.3.1
